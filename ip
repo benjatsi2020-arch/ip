@@ -1,0 +1,21 @@
+https://www.google.com/maps - %sistemas%
+www.google.com: 1     1 ms     1 ms     1 ms  2800:810:49d:4a6:a28e:78ff:fe69:f4f7
+  2    56 ms    54 ms    53 ms  2800:810:400:26::1
+  3    11 ms    12 ms    12 ms  fc00:0:200:112::1
+  4     *        *        *     Tiempo de espera agotado para esta solicitud.
+  5     *        *        *     Tiempo de espera agotado para esta solicitud.
+  6     *        *        *     Tiempo de espera agotado para esta solicitud.
+  7    13 ms    12 ms    11 ms  2800:810:3:a::5
+  8    13 ms    12 ms    12 ms  2001:4860:482b:7700::
+https://drive.google.com - %sistemas%
+drive.google.com: 1     1 ms     1 ms     1 ms  2800:810:49d:4a6:a28e:78ff:fe69:f4f7
+  2    13 ms    12 ms    13 ms  2800:810:400:26::1
+  3    11 ms    12 ms    10 ms  fc00:0:200:112::1
+  4     *        *        *     Tiempo de espera agotado para esta solicitud.
+  5     *        *        *     Tiempo de espera agotado para esta solicitud.
+  6     *        *        *     Tiempo de espera agotado para esta solicitud.
+  7    11 ms    14 ms    12 ms  2800:810:3:a::5
+  8    10 ms    11 ms    19 ms  2800:810:3:a::4
+  9    14 ms    13 ms    12 ms  2001:4860:0:1::8161
+ 10    12 ms    12 ms    12 ms  2001:4860:0:1::20b7
+ 11    12 ms    12 ms    12 ms  2800:3f0:4002:804::200e
